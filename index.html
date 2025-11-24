@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Neon Breakout 2D</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <div id="game-container">
+        <canvas id="gameCanvas"></canvas>
+
+        <!-- HUD -->
+        <div id="hud">
+            <div class="hud-item">SCORE: <span id="score">0</span></div>
+            <div class="hud-item">LIVES: <span id="lives">3</span></div>
+            <div class="hud-item">LEVEL: <span id="level">1</span></div>
+        </div>
+
+        <!-- Start Screen -->
+        <div id="start-screen" class="overlay active">
+            <h1 class="title">NEON BREAKOUT</h1>
+            <div class="difficulty-selector">
+                <p>SELECT DIFFICULTY</p>
+                <div class="difficulty-buttons">
+                    <button class="diff-btn" data-level="1">1</button>
+                    <button class="diff-btn" data-level="2">2</button>
+                    <button class="diff-btn selected" data-level="3">3</button>
+                    <button class="diff-btn" data-level="4">4</button>
+                    <button class="diff-btn" data-level="5">5</button>
+                </div>
+            </div>
+            <button id="start-btn" class="glow-btn">START GAME</button>
+            <div class="controls-info">
+                <p>ARROWS to Move | SPACE to Pause</p>
+            </div>
+        </div>
+
+        <!-- Game Over Screen -->
+        <div id="game-over-screen" class="overlay">
+            <h1 id="game-over-title">GAME OVER</h1>
+            <p>FINAL SCORE: <span id="final-score">0</span></p>
+            <button id="restart-btn" class="glow-btn">TRY AGAIN</button>
+        </div>
+
+        <!-- Pause Screen -->
+        <div id="pause-screen" class="overlay">
+            <h1>PAUSED</h1>
+            <p>PRESS SPACE TO RESUME</p>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
